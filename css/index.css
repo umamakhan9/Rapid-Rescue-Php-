@@ -1,0 +1,125 @@
+/* General Styles */
+* {
+    /* font-family: 'Roboto', Arial, sans-serif; */
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav {
+    color:maroon;
+    background-image: url('../images/ambulance3.jpg');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center bottom;
+        background-attachment: fixed;
+        height: 550px;
+        display: flex;
+        flex-direction: column;
+        font-family: "Playfair Display", serif;
+        font-optical-sizing: auto;
+        font-weight: weight;
+        font-style: normal;
+}
+
+.nav-link {
+    color:maroon;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    color:maroon;
+    font-weight:700 ;
+    font-size: 22px;
+
+}
+
+.navbar-brand {
+    color:maroon;
+   margin-left: 50px;
+   object-fit: contain;
+   font-weight: 700;
+}
+body {
+    line-height: 1.6;
+}
+.pp {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 400px;
+    font-weight: 600;
+    font-size: 16px;
+
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.service-hero {
+    /* height: 450px; */
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    margin-top: 50px;
+}
+.service-hero h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+.service-hero p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    max-width: 600px;
+}
+
+/* Service Cards */
+.service-section {
+    padding: 60px 0;
+}
+.service-card {
+    text-align: center;
+    padding: 30px 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 6px 8px rgba(0,0,0,0.15);
+}
+.service-card i {
+    font-size: 60px;
+    color: #d9534f;
+    margin-bottom: 20px;
+}
+.service-card h3 {
+    font-size: 1.75rem;
+    margin-bottom: 15px;
+}
+.service-card p {
+    font-size: 1rem;
+    color: #555;
+}
+
+
+@media (max-width: 768px) {
+    
+    .nav {
+        background-image: none;
+    }
+}
